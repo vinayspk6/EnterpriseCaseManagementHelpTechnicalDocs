@@ -1,0 +1,713 @@
+/* MadCap Table Style: */
+
+/*<meta Version="9" />*/
+
+mcTableStyle
+{
+	name: EnterpriseCaseManagementTables;
+	border-collapse: collapse;
+	border-left-style: solid;
+	border-left-width: 1px;
+	border-left-color: #000000;
+	border-right-style: solid;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-top-style: solid;
+	border-top-width: 1px;
+	border-top-color: #000000;
+	border-bottom-style: solid;
+	border-bottom-width: 1px;
+	border-bottom-color: #000000;
+	max-id: 4;
+	cell-padding-left: 6px;
+	cell-padding-right: 6px;
+	cell-padding-top: 6px;
+	cell-padding-bottom: 6px;
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+	border-bottom-right-radius: 10px;
+	border-bottom-left-radius: 10px;
+}
+
+mcTableColumnStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 1px;
+	separator-color: #696969;
+	name: Column1;
+	id: 0;
+}
+
+mcTableHeadStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 1px;
+	separator-color: #000000;
+	name: Header1;
+	id: 2;
+	background-color: #778899;
+}
+
+mcTableBodyStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 1px;
+	separator-color: #696969;
+	name: Body1;
+	id: 1;
+	background-color: #dcdcdc;
+	type: Automatic;
+	color: #696969;
+}
+
+mcTableBodyStyle
+{
+	span: 1;
+	id: 4;
+	name: Body2;
+	background-color: #add8e6;
+	separator-style: solid;
+	separator-width: 1px;
+	separator-color: #696969;
+}
+
+mcTableFootStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 1px;
+	separator-color: #000000;
+	name: Footer1;
+	id: 3;
+}
+
+
+/* Cell Styles: */
+ 
+.TableStyle-EnterpriseCaseManagementTables
+{
+	border-collapse: collapse;
+	border-left-style: solid;
+	border-left-color: #000000;
+	border-left-width: 1px;
+	border-right-style: solid;
+	border-right-color: #000000;
+	border-right-width: 1px;
+	border-top-style: solid;
+	border-top-color: #000000;
+	border-top-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #000000;
+	border-bottom-width: 1px;
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+	border-bottom-right-radius: 10px;
+	border-bottom-left-radius: 10px;
+	border-spacing: 0px 0px;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-Column-Column1
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-Head-Header1
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadI-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #778899;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadI-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadE-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+	background-color: #778899;
+	border-bottom-width: 1px;
+	border-bottom-color: #000000;
+	border-bottom-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadE-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadF-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #778899;
+	border-bottom-width: 1px;
+	border-bottom-color: #000000;
+	border-bottom-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadF-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadH-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+	background-color: #778899;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadH-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadD-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #778899;
+	border-bottom-width: 1px;
+	border-bottom-color: #000000;
+	border-bottom-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadD-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadC-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #778899;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadC-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadB-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+	background-color: #778899;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadB-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadA-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #778899;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadA-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadG-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #778899;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-HeadG-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-Foot-Footer1
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootI-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootI-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootE-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+	border-top-width: 1px;
+	border-top-color: #000000;
+	border-top-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootE-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootF-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-top-width: 1px;
+	border-top-color: #000000;
+	border-top-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootF-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootH-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootH-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootD-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-top-width: 1px;
+	border-top-color: #000000;
+	border-top-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootD-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootC-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootC-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootB-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootB-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootA-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootA-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootG-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-FootG-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-Body-Body1
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyI-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	background-color: #dcdcdc;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyI-Column1-Body1 p
+{
+	color: #696969;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	background-color: #dcdcdc;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1 p
+{
+	color: #696969;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyF-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	background-color: #dcdcdc;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyF-Column1-Body1 p
+{
+	color: #696969;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyH-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	background-color: #dcdcdc;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyH-Column1-Body1 p
+{
+	color: #696969;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyD-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	background-color: #dcdcdc;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyD-Column1-Body1 p
+{
+	color: #696969;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyC-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	background-color: #dcdcdc;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyC-Column1-Body1 p
+{
+	color: #696969;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyB-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	background-color: #dcdcdc;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyB-Column1-Body1 p
+{
+	color: #696969;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyA-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	background-color: #dcdcdc;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyA-Column1-Body1 p
+{
+	color: #696969;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyG-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	background-color: #dcdcdc;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyG-Column1-Body1 p
+{
+	color: #696969;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-Body-Body2
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyI-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #add8e6;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyI-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #add8e6;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyF-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #add8e6;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyF-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyH-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #add8e6;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyH-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyD-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #add8e6;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyD-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyC-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #add8e6;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyC-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyB-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #add8e6;
+	border-right-width: 1px;
+	border-right-color: #696969;
+	border-right-style: solid;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyB-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyA-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #add8e6;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyA-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyG-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #add8e6;
+}
+
+.TableStyle-EnterpriseCaseManagementTables-BodyG-Column1-Body2 p
+{
+	
+}
+
+

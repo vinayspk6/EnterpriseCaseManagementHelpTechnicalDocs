@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PageStyles>
+    <Page Width="800" Height="800" Padding="20px" PageSize="A4" PageType="title" PaddingLeft="2.5cm" PaddingRight="3.5cm" PaddingTop="2.5cm" PaddingBottom="2.5cm" BackgroundType="Solid" BackgroundColor="#e8ecef">
+        <Frame X="-32px" Y="847px" Width="668px" Height="103px" Flow="decoration0" Right="-68px" Bottom="-15px" BackgroundType="Solid" BackgroundColor="#697c86" Anchors="">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:body>
+                        <xhtml:p><xhtml:b>Oracle Financial Services ©</xhtml:b> <MadCap:variable xhtml:name="General.Year" xhtml:style="font-weight: bold;" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /></xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+        <Frame X="-32px" Y="99px" Width="671px" Height="108px" Flow="body" Right="-71px" Bottom="728px" />
+        <Frame X="-32px" Y="220px" Width="668px" Height="604px" FlowIndex="2" Flow="body" Right="-68px" Bottom="111px" />
+        <Frame X="-30px" Y="-41px" Width="286px" Height="115px" Flow="decoration1" Right="312px" Bottom="861px" BackgroundImage="../Images/Oracle_Logos.png" BackgroundRepeat="stretch" />
+    </Page>
+</PageStyles>

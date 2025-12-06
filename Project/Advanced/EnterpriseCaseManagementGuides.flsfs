@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultSearchFilterSet>
+  <SearchFilter
+    Name="Release Notes"
+    Order="0"
+    Concepts="Release Notes"></SearchFilter>
+  <SearchFilter
+    Name="NewFilter"
+    Comment=""
+    Order="1"
+    Concepts="User Guide" />
+</CatapultSearchFilterSet>

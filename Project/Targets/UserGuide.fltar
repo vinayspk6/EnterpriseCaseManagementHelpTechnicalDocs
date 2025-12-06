@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultTarget
+  Version="2"
+  Comment="New Target"
+  Type="PDF"
+  Destinations=""
+  ShowMadCapBacklink="true"
+  GlossaryTermConversion="marked"
+  MasterToc="/Project/TOCs/UserGuide.fltoc"
+  ConditionTagExpression="exclude[Default.ScreenOnly or Default.Web]">
+  <PrintedOutput
+    CollapseMargins="true"
+    GenerateTOCProxy="true"
+    GenerateIndexProxy="true"
+    GenerateGlossaryProxy="true"
+    OutputFormat="docx" />
+  <PDF
+    Tagged="true"
+    TitleBar="DocumentTitle"
+    InitialMagnification="100" />
+  <DocumentProperties
+    Title="User Guide [%=General.ProductName%] "
+    Author="Oracle Financial Services Software Private India Limited" />
+  <Variables>
+    <Variable
+      Name="General/GuideName">User Guide</Variable>
+  </Variables>
+  <Destinations>
+    <Destination
+      Link="/Project/Destinations/ECMPublish.fldes"
+      Publish="true"
+      IsResource="false" />
+  </Destinations>
+</CatapultTarget>

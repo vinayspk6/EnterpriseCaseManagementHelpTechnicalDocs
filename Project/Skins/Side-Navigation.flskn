@@ -1,0 +1,565 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultSkin
+  Version="6"
+  SkinType="WebHelp2"
+  ComponentType="MasterPage"
+  TemplateName="Fluid"
+  Comment="HTML5 Side Navigation skin"
+  EnableResponsiveOutput="True"
+  AutoSyncTOC="true">
+  <WebHelpOptions
+    NavigationPanePosition="Left"
+    OffCanvasMenuStyle="Accordion"
+    MainMenuPosition="Left"
+    EnableSticky="All" />
+  <Stylesheet>
+    <Styles>
+      <Style
+        Name="Logo">
+        <Properties>
+          <Property
+            Name="BackgroundImage">url('Oracle_Logos.png')</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Side Navigation Menu">
+        <Properties>
+          <Property
+            Name="BackgroundColor">#3A464D</Property>
+          <Property
+            Name="BorderRight">solid 6px #c71e21</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Menu" />
+      <Style
+        Name="Search Input">
+        <Properties>
+          <Property
+            Name="Color">var(--Dark)</Property>
+          <Property
+            Name="BackgroundColor">#ffffff</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Filter Drop-down">
+        <Properties>
+          <Property
+            Name="BackgroundColor">var(--Lightest)</Property>
+          <Property
+            Name="Color">var(--Dark)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Auto-complete">
+        <Properties>
+          <Property
+            Name="BackgroundColor">var(--Lightest)</Property>
+          <Property
+            Name="BorderLeft">solid 1px var(--Dark)</Property>
+          <Property
+            Name="BorderRight">solid 1px var(--Dark)</Property>
+          <Property
+            Name="BorderTop">solid 1px var(--Dark)</Property>
+          <Property
+            Name="BorderBottom">solid 1px var(--Dark)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Auto-complete Item (selected)">
+        <Properties>
+          <Property
+            Name="BackgroundColor">var(--Light)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Auto-complete Item: Description">
+        <Properties>
+          <Property
+            Name="Color">var(--Dark)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Side Navigation Menu Item">
+        <Classes>
+          <StyleClass
+            Name="Expander Icon">
+            <Properties>
+              <Property
+                Name="ExpanderBorderColor">var(--Lightest)</Property>
+            </Properties>
+          </StyleClass>
+          <StyleClass
+            Name="1st Level">
+            <Properties>
+              <Property
+                Name="BorderBottom">solid 1px #303335</Property>
+              <Property
+                Name="Color">#F7F9FA</Property>
+            </Properties>
+          </StyleClass>
+        </Classes>
+        <Properties>
+          <Property
+            Name="Color">var(--Lightest)</Property>
+          <Property
+            Name="BorderBottom">solid 1px #303335</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Heading">
+        <Properties>
+          <Property
+            Name="BorderBottom">solid 1px var(--Light)</Property>
+          <Property
+            Name="Color">var(--Dark)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Suggestion Link">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Result Link">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Result Link (active)">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Result Link (focus)">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Result Link (visited)">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Result Path">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Glossary Result">
+        <Properties>
+          <Property
+            Name="BoxShadowColor">var(--Medium)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Pagination Item">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+          <Property
+            Name="BorderLeft">solid 1px var(--Lightest)</Property>
+          <Property
+            Name="BorderRight">solid 1px var(--Lightest)</Property>
+          <Property
+            Name="BorderTop">solid 1px var(--Lightest)</Property>
+          <Property
+            Name="BorderBottom">solid 1px var(--Lightest)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Pagination Item (selected)">
+        <Properties>
+          <Property
+            Name="BorderTop">solid 1px var(--Light)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Pagination Item (hover)">
+        <Properties>
+          <Property
+            Name="BorderTop">solid 1px var(--Light)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Header">
+        <Properties>
+          <Property
+            Name="BackgroundGradient">vertical transparent #b8D8EB</Property>
+          <Property
+            Name="BackgroundColor">#F7F9FA</Property>
+          <Property
+            Name="PaddingBottom">10px</Property>
+          <Property
+            Name="PaddingTop">10px</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Micro Content Response Link">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Micro Content Response Link (active)">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Micro Content Response Link (focus)">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Micro Content Response Link (hover)">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Micro Content Response Link (visited)">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Micro Content Response Path">
+        <Properties>
+          <Property
+            Name="Color">var(--Primary)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Micro Content Response Button">
+        <Properties>
+          <Property
+            Name="BorderTop">solid 1px var(--Medium)</Property>
+          <Property
+            Name="BorderBottom">solid 1px var(--Medium)</Property>
+          <Property
+            Name="BackgroundRepeat">no-repeat</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Filter">
+        <Properties>
+          <Property
+            Name="BackgroundColor">var(--Lightest)</Property>
+          <Property
+            Name="BorderLeft">none 1px var(--Darkest)</Property>
+          <Property
+            Name="BorderRight">none 1px var(--Darkest)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Filter Drop-down (hover)">
+        <Properties>
+          <Property
+            Name="BackgroundColor">var(--Lightest)</Property>
+          <Property
+            Name="Color">var(--Darkest)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Auto-complete Item">
+        <Properties>
+          <Property
+            Name="Color">var(--Darkest)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Skip to Content">
+        <Properties>
+          <Property
+            Name="BackgroundColor">var(--Lightest)</Property>
+          <Property
+            Name="Color">var(--Dark)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Central Account Link">
+        <Properties>
+          <Property
+            Name="Color">var(--Light)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Central Account Menu">
+        <Properties>
+          <Property
+            Name="BackgroundColor">var(--Lightest)</Property>
+          <Property
+            Name="BoxShadowColor">var(--Light)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Central Account Menu Link">
+        <Properties>
+          <Property
+            Name="Color">var(--Dark)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Central Account Menu Separator">
+        <Properties>
+          <Property
+            Name="Color">var(--Light)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Side Navigation Menu Item (hover)">
+        <Properties>
+          <Property
+            Name="BackgroundColor">transparent</Property>
+          <Property
+            Name="Color">#F7F9FA</Property>
+          <Property
+            Name="FontWeight">bold</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Micro Content Result">
+        <Properties>
+          <Property
+            Name="BoxShadowColor">var(--Light)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Micro Content Phrase">
+        <Properties>
+          <Property
+            Name="Color">var(--Dark)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Search Micro Content Response Fade">
+        <Properties>
+          <Property
+            Name="BackgroundGradient">vertical transparent var(--Lightest)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Knowledge Panel Result">
+        <Properties>
+          <Property
+            Name="BoxShadowColor">var(--Medium)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Knowledge Panel Phrase">
+        <Properties>
+          <Property
+            Name="Color">var(--Dark)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Knowledge Panel Truncated Response Button">
+        <Properties>
+          <Property
+            Name="BorderTop">solid 1px var(--Medium)</Property>
+          <Property
+            Name="BorderBottom">solid 1px var(--Medium)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Knowledge Panel Truncated Response Fade">
+        <Properties>
+          <Property
+            Name="BackgroundGradient">vertical transparent var(--Lightest)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Micro Content FAQ Item">
+        <Properties>
+          <Property
+            Name="BoxShadowColor">var(--Medium)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Micro Content FAQ Phrase">
+        <Properties>
+          <Property
+            Name="Color">var(--Dark)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Micro Content Knowledge Item">
+        <Properties>
+          <Property
+            Name="BoxShadowColor">var(--Medium)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Micro Content Knowledge Phrase">
+        <Properties>
+          <Property
+            Name="Color">var(--Dark)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Micro Content Knowledge Truncated Response Button">
+        <Properties>
+          <Property
+            Name="BorderTop">solid 1px var(--Medium)</Property>
+          <Property
+            Name="BorderBottom">solid 1px var(--Medium)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Micro Content Knowledge Truncated Response Fade">
+        <Properties>
+          <Property
+            Name="BackgroundGradient">vertical transparent var(--Lightest)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Micro Content Promotion Item">
+        <Properties>
+          <Property
+            Name="BoxShadowColor">var(--Medium)</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Micro Content Promotion Phrase">
+        <Properties>
+          <Property
+            Name="Color">var(--Dark)</Property>
+        </Properties>
+      </Style>
+      <Medium
+        Name="Mobile">
+        <Style
+          Name="Skip to Content">
+          <Properties>
+            <Property
+              Name="BackgroundColor">var(--Lightest)</Property>
+            <Property
+              Name="Color">var(--Dark)</Property>
+          </Properties>
+        </Style>
+      </Medium>
+      <Style
+        Name="Search Bar">
+        <Properties>
+          <Property
+            Name="BorderLeft">solid 1px #cbd5dc</Property>
+          <Property
+            Name="BorderRight">solid 1px #cbd5dc</Property>
+          <Property
+            Name="BorderTop">none 1px #cbd5dc</Property>
+          <Property
+            Name="BorderBottom">none 1px #cbd5dc</Property>
+          <Property
+            Name="BorderTopLeftRadius">4px</Property>
+          <Property
+            Name="BorderTopRightRadius">4px</Property>
+          <Property
+            Name="BorderBottomRightRadius">4px</Property>
+          <Property
+            Name="BorderBottomLeftRadius">4px</Property>
+          <Property
+            Name="Height">3em</Property>
+        </Properties>
+      </Style>
+      <Style
+        Name="Side Navigation Menu Item (selected)">
+        <Properties>
+          <Property
+            Name="BackgroundColor">#F7F9FA</Property>
+          <Property
+            Name="BorderLeft">solid 6px #bedbec</Property>
+          <Property
+            Name="BorderBottom">none 0px #bedbec</Property>
+          <Property
+            Name="Color">#3A464D</Property>
+          <Property
+            Name="BorderTopLeftRadius">4px</Property>
+          <Property
+            Name="BorderTopRightRadius">4px</Property>
+          <Property
+            Name="BorderBottomRightRadius">4px</Property>
+          <Property
+            Name="BorderBottomLeftRadius">4px</Property>
+        </Properties>
+      </Style>
+      <Medium
+        Name="Tablet">
+        <Style
+          Name="Navigation Panel">
+          <Properties>
+            <Property
+              Name="BackgroundColor">var(--Dark)</Property>
+          </Properties>
+        </Style>
+        <Style
+          Name="Navigation Panel Item">
+          <Properties>
+            <Property
+              Name="BorderBottom">solid 1px var(--Dark)</Property>
+            <Property
+              Name="Color">var(--Lightest)</Property>
+          </Properties>
+          <Classes>
+            <StyleClass
+              Name="Expander Icon">
+              <Properties>
+                <Property
+                  Name="ExpanderBorderColor">var(--Lightest)</Property>
+              </Properties>
+            </StyleClass>
+          </Classes>
+        </Style>
+        <Style
+          Name="Navigation Panel Item (hover)">
+          <Properties>
+            <Property
+              Name="BackgroundColor">var(--Dark)</Property>
+            <Property
+              Name="Color">var(--Medium)</Property>
+          </Properties>
+        </Style>
+        <Style
+          Name="Skip to Content">
+          <Properties>
+            <Property
+              Name="BackgroundColor">var(--Lightest)</Property>
+            <Property
+              Name="Color">var(--Dark)</Property>
+          </Properties>
+        </Style>
+        <Style
+          Name="Logo">
+          <Properties>
+            <Property
+              Name="AlignmentHorizontal">middle</Property>
+          </Properties>
+        </Style>
+      </Medium>
+    </Styles>
+    <Stylesheet></Stylesheet>
+    <Resources>
+      <Resource
+        Name="Oracle_Logos.png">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</Resource>
+    </Resources>
+  </Stylesheet>
+  <Strings />
+</CatapultSkin>

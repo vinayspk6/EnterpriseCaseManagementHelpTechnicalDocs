@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultTarget
+  Version="2"
+  Comment="New Target"
+  Type="WebHelp2"
+  Destinations=""
+  ShowMadCapBacklink="true"
+  GlossaryTermConversion="marked"
+  DefaultUrl="/Content/Home.htm"
+  MasterToc="/Project/TOCs/Online.fltoc"
+  MasterStylesheet="/Content/Resources/Stylesheets/EnterpriseCaseManagementCustom.css"
+  OutputFile="[%=General.ProductName%]OnlineHelp"
+  OutputFolder="C:\ECMBuild"
+  Skin="/Project/Skins/Side-Navigation.flskn"
+  TopicToolbarSkin="/Project/Skins/ECMTopicToolbar.flskn"
+  FaviconSkin="/Project/Skins/ECMFavicon.flskn"
+  ConditionTagExpression="exclude[Default.PrintOnly]"
+  MasterPage="/Content/Resources/TemplatePages/ECMTopicTemplate.flmsp"
+  SearchFilterSet="/Project/Advanced/EnterpriseCaseManagementGuides.flsfs">
+  <PrintedOutput
+    CollapseMargins="true"
+    GenerateTOCProxy="true"
+    GenerateIndexProxy="true"
+    GenerateGlossaryProxy="true"
+    OutputFormat="doc" />
+  <PDF
+    Tagged="true"
+    TitleBar="DocumentTitle" />
+  <Destinations>
+    <Destination
+      Link="/Project/Destinations/ECMPublish.fldes"
+      Publish="true"
+      IsResource="false" />
+  </Destinations>
+  <MicroContentSearch>
+    <FeaturedSnippets
+      type="AllFiles"
+      numberOfResults="1">
+      <microContentSubset />
+    </FeaturedSnippets>
+    <KnowledgePanel
+      type="SelectedFiles"
+      numberOfResults="1">
+      <microContentSubset>
+        <file
+          link="/Content/Resources/MicroContent/Enterprise Case Management.flmco" />
+      </microContentSubset>
+    </KnowledgePanel>
+  </MicroContentSearch>
+  <Variables>
+    <Variable
+      Name="General/GuideName">User Guide</Variable>
+  </Variables>
+</CatapultTarget>

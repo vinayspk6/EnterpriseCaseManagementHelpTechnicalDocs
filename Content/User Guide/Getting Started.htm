@@ -1,0 +1,252 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+        <link href="../Resources/TableStyles/EnterpriseCaseManagementTables.css" rel="stylesheet" MadCap:stylesheetType="table" /><title>Getting Started</title>
+        <meta name="description" content="Get started with [%=General.ProductName%]. learn its features." MadCap:metaTagSet="NewMetaTagSet.flmeta" />
+    </head>
+    <body>
+        <h1>
+            <MadCap:concept term="User Guide" />Getting Started</h1>
+        <p>This chapter provides step-by-step instructions to log in to the <MadCap:variable name="General.ProductName" />  application and manage the different features of the Oracle Financial Services Analytical Applications (OFSAA) application page.</p>
+        <ul>
+            <li>
+                <p><a href="#System">System Requirements</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="#Accessin">Accessing ECM Application</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="#Troubles">Troubleshooting Your Display</a>
+                </p>
+            </li>
+        </ul>
+        <h2><a name="System"></a>System Requirements</h2>
+        <p>This section describes the various Operating Systems, Database, Web server, and Web application server versions, and other variant details on which this release of the OFS ECM Application Pack has been qualified.</p>
+        <table class="TableStyle-EnterpriseCaseManagementTables" cellspacing="0" style="mc-table-style: url('../Resources/TableStyles/EnterpriseCaseManagementTables.css');">
+            <caption>ECM System Requirements</caption>
+            <col class="TableStyle-EnterpriseCaseManagementTables-Column-Column1" />
+            <col class="TableStyle-EnterpriseCaseManagementTables-Column-Column1" />
+            <tbody>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1">
+                        <p>Operating System</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body2">
+                    <td class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2">
+                        <p>Oracle Linux / Red Hat Enterprise Linux
+ (x86-64)</p>
+                        <p>&#160;</p>
+                    </td>
+                    <td colspan="3" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2">
+                        <p>Oracle Linux Server release 7.5 and above
+ - 64 bit</p>
+                        <p>Oracle Linux Server release 8 - 64 bit</p>
+                        <p>Note: Same version of RHEL is supported</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                    <td class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1">
+                        <p>Oracle Solaris (SPARC) </p>
+                        <p>&#160;</p>
+                    </td>
+                    <td colspan="3" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1">
+                        <p>11.3+- 64 bit</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body2">
+                    <td class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2">
+                        <p>Shell</p>
+                    </td>
+                    <td colspan="3" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2">
+                        <p>KORN Shell (KSH)</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1">
+                        <p>Note:</p>
+                        <p>If the operating system is RHEL, install
+ the package lsb_release with one of the following commands by logging in as
+ root user:</p>
+                        <p>yum install redhat-lsb-core</p>
+                        <p>yum install redhat-lsb</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body2">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2">
+                        <p>Java Runtime Environment</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                    <td class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1">
+                        <p>Oracle Linux / Red Hat Enterprise Linux</p>
+                    </td>
+                    <td colspan="3" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1">
+                        <p>Oracle Java Runtime Environment (JRE)
+ 1.8.x - 64 bit</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body2">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2">
+                        <p>Oracle Database Server and Client</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1">
+                        <p>Oracle Database Server Client 19.3+ </p>
+                        <p>Oracle Database Server Enterprise
+ Edition  19.3+ </p>
+                        <p>- 64 bit RAC/ Non-RAC with/ without
+ partitioning option</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body2">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2">
+                        <p>OLAP</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1">
+                        <p>V 11.1.2.1+ (Server and Client) with
+ Oracle 11g Database</p>
+                        <p>V 11.1.2.3+ (Server and Client) with
+ Oracle 12c Database</p>
+                        <p>V 11.2.0.3+ with Oracle 11g Database</p>
+                        <p>V 12.1.0.1+ with Oracle 12c Database</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body2">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2">
+                        <p>Web server/ Web
+ application server</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                    <td colspan="3" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1">
+                        <p>Oracle Linux / Red Hat</p>
+                        <p>Enterprise Linux/ IBM</p>
+                        <p>Solaris</p>
+                    </td>
+                    <td>
+                        <p>·&#160;&#160;&#160; Oracle HTTP Server 11.1.1.1/ Apache HTTP Server 2.2.x/ IBM HTTP
+ Server.</p>
+                        <p>·&#160;&#160;&#160; Oracle WebLogic Server 12.2.x and 14.1.x - 64 bit </p>
+                        <p>·&#160;&#160;&#160; IBM WebSphere Application Server 9.0.0.x with bundled IBM Java
+ Runtime - 64 bit </p>
+                        <p>·&#160;&#160;&#160; Apache Tomcat v9.0.x - 64 bit</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body2">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2">
+                        <p>Note:</p>
+                        <p>OFSAA Infrastructure web component
+ deployment on Oracle WebLogic Server with Oracle JRockit is not supported.</p>
+                        <p>For deployment on Oracle WebLogic Server
+ (64 bit) with Java 8, download from http://support.oracle.com/.</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body1">
+                        <p>Desktop Requirements</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body2">
+                    <td colspan="2" class="TableStyle-EnterpriseCaseManagementTables-BodyD-Column1-Body2">
+                        <p>Operating System</p>
+                    </td>
+                    <td colspan="2">
+                        <p>Windows 10</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                    <td colspan="2" class="TableStyle-EnterpriseCaseManagementTables-BodyD-Column1-Body1">
+                        <p>Browser</p>
+                    </td>
+                    <td colspan="2">
+                        <p>Chrome Version 90.0.4430.212</p>
+                        <p>Firefox Version 78.10.1esr</p>
+                        <p>Microsoft EdgeVersion 90.0.818.62 </p>
+                        <p>Turn off Pop-up blocker settings. </p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body2">
+                    <td colspan="2" class="TableStyle-EnterpriseCaseManagementTables-BodyD-Column1-Body2">
+                        <p>Office Tools</p>
+                    </td>
+                    <td colspan="2">
+                        <p>MS Office 2010/2013</p>
+                        <p>Adobe Acrobat Reader 8 or above</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                    <td colspan="2" class="TableStyle-EnterpriseCaseManagementTables-BodyD-Column1-Body1">
+                        <p>Screen Resolution</p>
+                    </td>
+                    <td colspan="2">
+                        <p>Minimum screen resolution &amp; Scaling
+ should be “1366 * 768 with 100% scaling.</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body2">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyE-Column1-Body2">
+                        <p>Other Software</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                    <td colspan="2" class="TableStyle-EnterpriseCaseManagementTables-BodyD-Column1-Body1">
+                        <p>Directory Services</p>
+                    </td>
+                    <td colspan="2">
+                        <p>OFSAAI is qualified on both OPEN LDAP
+ 2.2.29+ and Oracle Internet Directory v 11.1.1.3.0. However, it can be
+ integrated with other directory services software such as MS Active
+ Directory.</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body2">
+                    <td colspan="4" class="TableStyle-EnterpriseCaseManagementTables-BodyB-Column1-Body2">
+                        <p>Note: Configuration of Directory services software for OFSAAI
+ installation is optional. Open LDAP must be installed on MS Windows Server
+ machine.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <h2>&#160;</h2>
+        <h2><a name="Accessin"></a>Accessing OFSECM Application</h2>
+        <p>Access to the Oracle Financial Services Enterprise Case Management application depends on the Inter¬net or Intranet environment. Oracle Financial Services Enterprise Case Management is accessed through Microsoft Internet Explorer (IE) Chrome. Your system administrator provides the intranet address uniform resource locator (URL).</p>
+        <p>Your system administrator provides you with a User ID and Password. Log in to the application through the OFSAA login page. You will be prompted to change your password on your first login. You can change your password whenever required after logging in. For security purposes, you can change the password. For more information, see Change Password section.</p>
+        <p class="notes">Note: Based on your firm’s configuration, you can also log in with Single Sign-On (SSO).</p>
+        <p>To access OFSECM Application, follow these steps:</p>
+        <p>Enter the URL into your browser using the following format:</p>
+        <p>&lt;scheme/ protocol&gt;://&lt;ip address/ hostname&gt;:&lt;port number&gt;/&lt;context-name&gt;/login.jsp</p>
+        <p>For example: <a href="#https://myserver:9080/ofsaaapp/login.jsp">https://myserver:9080/ofsaaapp/login.jsp</a></p>
+        <p>The OFSAA login page displays.</p>
+        <p>
+            <img src="../Resources/Images/OFSAA_Login_Page.jpg" title="OFSSA Login Lage" alt="This image Displays OFSAA Login Page." style="border-left-style: solid;border-left-width: 2px;border-left-color: ;border-right-style: solid;border-right-width: 2px;border-right-color: ;border-top-style: solid;border-top-width: 2px;border-top-color: ;border-bottom-style: solid;border-bottom-width: 2px;border-bottom-color: ;width: 1139px;height: 595px;" />
+        </p>
+        <ol>
+            <li>
+                <p>Select the Language from the Language drop-down list.</p>
+            </li>
+            <li>
+                <p>Enter your User ID and Password.</p>
+            </li>
+            <li>
+                <p>Click Login. </p>
+            </li>
+        </ol>
+        <p>The OFSECM Application landing page displays.</p>
+        <p>
+            <img src="../Resources/Images/OFSAA_Landing_Page.jpg" title="OFSAA Landing Page" alt="This image displays OFSAA Landing Page" style="border-left-style: solid;border-left-width: 2px;border-left-color: ;border-right-style: solid;border-right-width: 2px;border-right-color: ;border-top-style: solid;border-top-width: 2px;border-top-color: ;border-bottom-style: solid;border-bottom-width: 2px;border-bottom-color: ;width: 1148px;height: 437px;" />
+        </p>
+        <h2><a name="Troubles"></a>Troubleshooting Your Display</h2>
+        <p>If you experience problems logging into Oracle Financial Services ECM or with your display, the browser settings may be incompatible with running OFSAA applications. The following sections provide instructions to set the Web display options for OFSAA applications within Internet Explorer (IE).</p>
+        <p class="notes">Note: The following procedures apply to all versions of IE listed in the “<a href="#System">System Requirements,</a>”. Separate procedures are listed for each version where differences exist in the locations of settings and options.</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+        <p>&#160;</p>
+    </body>
+</html>

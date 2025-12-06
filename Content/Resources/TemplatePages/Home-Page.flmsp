@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+    </head>
+    <body>
+        <MadCap:bodyProxy />
+        <div class="home-footer">
+            <table style="width: 100%;mc-table-style: url('../TableStyles/EnterpriseCaseManagementTables.css');" class="TableStyle-EnterpriseCaseManagementTables" cellspacing="0">
+                <col class="TableStyle-EnterpriseCaseManagementTables-Column-Column1" />
+                <col class="TableStyle-EnterpriseCaseManagementTables-Column-Column1" />
+                <tbody>
+                    <tr class="TableStyle-EnterpriseCaseManagementTables-Body-Body1">
+                        <td class="TableStyle-EnterpriseCaseManagementTables-BodyB-Column1-Body1">
+                            <p class="footer"><MadCap:variable name="General.Email" />
+                            </p>
+                            <p class="footer"><MadCap:variable name="General.PhoneNumber" />
+                            </p>
+                            <p class="footer"><MadCap:variable name="General.StreetAddress" />
+                            </p>
+                            <p class="footer"><MadCap:variable name="General.CityStateZip" />
+                            </p>
+                            <p class="footer-sub">Created Using MadCap&#160;Flare</p>
+                        </td>
+                        <td class="TableStyle-EnterpriseCaseManagementTables-BodyA-Column1-Body1">
+                            &#160;
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>

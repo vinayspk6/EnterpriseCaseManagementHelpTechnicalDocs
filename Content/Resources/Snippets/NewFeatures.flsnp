@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <body>
+        <h3><a name="Trusted"></a>Trusted Pair</h3>
+        <p>Is the concept of reducing the number of false positive events by identifying transactions between parties viewed as having a trusted relationship. After analyzing events, you can determine two parties are trusted when the activity between the two parties is an acceptable business practice and poses little risk to the institution.</p>
+        <p>These transactions can be optionally excluded from detection for many Money Laundering (ML) class scenarios through the use of a threshold parameter. If the relationship between a pair of parties is marked Trusted for a designated period of time and is excluded from the process of behavior detection, the workload of an analyst can be greatly reduced. This allows institutions to potentially score these types of alerts as lower priority or execute automated auto-close rules.</p>
+        <p>When investigating a case, ECM users can define a trust for two parties on a transaction and then define the direction of the transaction and the duration of the trust.</p>
+        <h3><a name="Transact"></a>Transaction Chart</h3>
+        <p>It is a graphical representation of all the transactions for all the customers involved in the selected case within the defined time period. This helps investigators identify patterns of expected customer activity.</p>
+        <h3><a name="Preview"></a>Preview Case</h3>
+        <p>It helps a user to quickly preview the case details without having to leave the ECM Search and List page.</p>
+        <h3><a name="Alerted"></a>Alerted Party Tab</h3>
+        <p>It is a new tab grouping is introduced to group the business entities such as Account, Customer, External Entity, Employee, Household, Investment Advisor, Correspondent Bank, Financial.</p>
+    </body>
+</html>

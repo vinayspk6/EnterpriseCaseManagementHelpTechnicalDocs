@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultToc
+  Version="1">
+  <TocEntry
+    Title="Release Notes">
+    <TocEntry
+      Title="ReleaseNotes"
+      Link="/Project/TOCs/ReleaseNotes.fltoc"
+      ReplaceMergeNode="true"></TocEntry>
+  </TocEntry>
+  <TocEntry
+    Title="User Guide">
+    <TocEntry
+      Title="UserGuide"
+      Link="/Project/TOCs/UserGuide.fltoc"
+      ReplaceMergeNode="true"></TocEntry>
+  </TocEntry>
+  <TocEntry
+    Title="References"
+    ReplaceMergeNode="false">
+    <TocEntry
+      Title="[%=System.LinkedTitle%]"
+      Link="/Content/D-Reference/FAQs.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    <TocEntry
+      Title="[%=System.LinkedTitle%]"
+      Link="/Content/D-Reference/Tips.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    <TocEntry
+      Title="[%=System.LinkedTitle%]"
+      Link="/Content/D-Reference/Company.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+  </TocEntry>
+</CatapultToc>

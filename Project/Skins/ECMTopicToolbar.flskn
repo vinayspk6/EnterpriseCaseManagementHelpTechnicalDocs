@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultSkin
+  Version="6"
+  SkinType="Component"
+  Comment="HTML5 Toolbar skin"
+  ComponentType="TopicToolbar"
+  EnableResponsiveOutput="True">
+  <Stylesheet>
+    <Styles>
+      <Style
+        Name="ToolbarItem">
+        <Properties>
+          <Property
+            Name="BackgroundGradient">vertical transparent transparent</Property>
+          <Property
+            Name="BackgroundColor">#697C86</Property>
+          <Property
+            Name="BorderLeft">none 1px #e1e1e1</Property>
+          <Property
+            Name="BorderRight">none 1px #e1e1e1</Property>
+          <Property
+            Name="BorderTop">none 1px #e1e1e1</Property>
+          <Property
+            Name="BorderBottom">none 1px #e1e1e1</Property>
+        </Properties>
+      </Style>
+    </Styles>
+  </Stylesheet>
+  <TopicToolbar
+    EnableCustomLayout="true"
+    Buttons="PreviousTopic|NextTopic|Print" />
+  <Strings />
+</CatapultSkin>

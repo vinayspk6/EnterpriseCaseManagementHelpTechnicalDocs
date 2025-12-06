@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultBatchTarget
+  Version="1"
+  Comment="New Batch Target">
+  <Targets>
+    <Target
+      Icon="System.Drawing.Bitmap"
+      Name="EnterpriseCaseManagementHTML5"
+      Type="HTML5"
+      Build="true"
+      Publish="true"
+      LastBuilt="2025-12-06T20:45:22.7285222+05:30"
+      LastPublished="2025-12-06T20:45:38.9772517+05:30" />
+    <Target
+      Icon="System.Drawing.Bitmap"
+      Name="HTML5"
+      Type="HTML5"
+      LastBuilt="2025-12-06T20:20:36.5485040+05:30" />
+    <Target
+      Icon="System.Drawing.Bitmap"
+      Name="PDF"
+      Type="PDF"
+      Build="true"
+      Publish="true"
+      LastBuilt="2025-12-06T21:59:23.5984277+05:30"
+      LastPublished="2025-12-06T21:59:27.3330401+05:30" />
+    <Target
+      Icon="System.Drawing.Bitmap"
+      Name="UserGuide"
+      Type="PDF"
+      Build="true"
+      Publish="true"
+      LastBuilt="2025-12-06T21:35:21.9405650+05:30"
+      LastPublished="2025-12-06T21:35:33.8654041+05:30" />
+  </Targets>
+</CatapultBatchTarget>

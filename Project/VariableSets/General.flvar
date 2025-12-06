@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultVariableSet>
+  <Variable
+    Comment=""
+    Name="CompanyName"
+    EvaluatedDefinition="Oracle Finanical Services Software Ltd">Oracle Finanical Services Software Ltd</Variable>
+  <Variable
+    Comment=""
+    Name="PhoneNumber"
+    EvaluatedDefinition="91 80 4918 0000">91 80 4918 0000</Variable>
+  <Variable
+    Name="Email"
+    Comment=""
+    EvaluatedDefinition="investors-vp-ofss_in_grp@oracle.com">investors-vp-ofss_in_grp@oracle.com</Variable>
+  <Variable
+    Name="StreetAddress"
+    Comment=""
+    EvaluatedDefinition="Embassy Business Park, C V Raman Nagar">Embassy Business Park, C V Raman Nagar</Variable>
+  <Variable
+    Name="CityStateZip"
+    Comment=""
+    EvaluatedDefinition="Bengaluru, Karnataka 560093, India">Bengaluru, Karnataka 560093, India</Variable>
+  <Variable
+    Name="UserGuideTitle"
+    Comment=""
+    OriginalName="PDFGuideTitle"
+    EvaluatedDefinition="Product User Guide">Product User Guide</Variable>
+  <Variable
+    Name="VersionNumber"
+    OriginalName="VersionNumberDot"
+    EvaluatedDefinition="8.1.1.2">8.1.1.2</Variable>
+  <Variable
+    Name="Year"
+    Comment=""
+    Type="DateTime"
+    LastUpdated="2016-02-16T22:11:15.8176589-08:00"
+    EvaluatedDefinition="yyyy">yyyy</Variable>
+  <Variable
+    Name="ProductName"
+    Comment=""
+    EvaluatedDefinition="Enterprise Case Management">Enterprise Case Management</Variable>
+  <Variable
+    Name="GuideName"
+    Comment=""
+    EvaluatedDefinition="" />
+</CatapultVariableSet>

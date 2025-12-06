@@ -1,0 +1,19 @@
+/*<meta />*/
+
+/* MadCap-Branding applanguage:Templates/Projects/Online & Print/Side Navigation and PDF/ */
+
+:root
+{
+	--HeroImage: url('../Images/Hero-Image.png');
+	--LogoImage: url('../Images/Logo.png');
+	--LogoImagePrint: url('../Images/Logo.svg');
+	--Medium: #A4AAAE;
+	--Darkest: #000000;
+	--Light: #DADEE1;
+	--Lightest: #FFFFFF;
+	--Secondary: #CDE0E7;
+	--Dark: #45494C;
+	--Primary: #076685;
+	--FontFamily: Arial, Avenir, Myriad;
+}
+

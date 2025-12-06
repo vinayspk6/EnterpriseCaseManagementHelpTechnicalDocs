@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MicroContentSet Comment="Default micro content set." xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" MadCap:isSortedByPhrase="True">
+    <MicroContent id="features">
+        <MicroContentPhrase>Features</MicroContentPhrase>
+        <MicroContentPhrase>How to Access Case Summay Page</MicroContentPhrase>
+        <MicroContentPhrase>Getting Started</MicroContentPhrase>
+        <MicroContentPhrase>Investigating Cases</MicroContentPhrase>
+        <MicroContentPhrase>Workflows</MicroContentPhrase>
+        <MicroContentResponse href="../../User Guide/Introduction.htm#microcontent1" />
+    </MicroContent>
+    <MicroContent id="new-features">
+        <MicroContentPhrase>New Features</MicroContentPhrase>
+        <MicroContentResponse href="../../Release Notes/New Features.htm#top" />
+    </MicroContent>
+</MicroContentSet>
